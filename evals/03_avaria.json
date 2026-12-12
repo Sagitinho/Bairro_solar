@@ -1,0 +1,9 @@
+{
+  "nome": "03_avaria_sem_relato",
+  "panelId": "J",
+  "production": 0.2,
+  "neighbourMean": 9.8,
+  "history": [9.7, 9.6, 9.8, 0.2],
+  "reports": [],
+  "expectedCause": "avaria"
+}

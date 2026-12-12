@@ -1,0 +1,89 @@
+{
+  "nome": "cenario_principal_3_ruas_12_telhados_20_casas",
+  "casas": [
+    {"id":"h1","panelId":"A","gateway":"gw-rua1"}, {"id":"h2","panelId":"A","gateway":"gw-rua1"},
+    {"id":"h3","panelId":"B","gateway":"gw-rua1"}, {"id":"h4","panelId":"B","gateway":"gw-rua1"},
+    {"id":"h5","panelId":"C","gateway":"gw-rua1"}, {"id":"h6","panelId":"C","gateway":"gw-rua1"},
+    {"id":"h7","panelId":"D","gateway":"gw-rua1"}, {"id":"h8","panelId":"D","gateway":"gw-rua1"},
+    {"id":"h9","panelId":"E","gateway":"gw-rua2"}, {"id":"h10","panelId":"E","gateway":"gw-rua2"},
+    {"id":"h11","panelId":"F","gateway":"gw-rua2"}, {"id":"h12","panelId":"F","gateway":"gw-rua2"},
+    {"id":"h13","panelId":"G","gateway":"gw-rua2"}, {"id":"h14","panelId":"G","gateway":"gw-rua2"},
+    {"id":"h15","panelId":"H","gateway":"gw-rua2"}, {"id":"h16","panelId":"H","gateway":"gw-rua2"},
+    {"id":"h17","panelId":"I","gateway":"gw-rua3"}, {"id":"h18","panelId":"J","gateway":"gw-rua3"},
+    {"id":"h19","panelId":"K","gateway":"gw-rua3"}, {"id":"h20","panelId":"L","gateway":"gw-rua3"}
+  ],
+  "telhados": [
+    {"id":"A","rua":"Rua 1","gateway":"gw-rua1"}, {"id":"B","rua":"Rua 1","gateway":"gw-rua1"},
+    {"id":"C","rua":"Rua 1","gateway":"gw-rua1"}, {"id":"D","rua":"Rua 1","gateway":"gw-rua1"},
+    {"id":"E","rua":"Rua 2","gateway":"gw-rua2"}, {"id":"F","rua":"Rua 2","gateway":"gw-rua2"},
+    {"id":"G","rua":"Rua 2","gateway":"gw-rua2"}, {"id":"H","rua":"Rua 2","gateway":"gw-rua2"},
+    {"id":"I","rua":"Rua 3","gateway":"gw-rua3"}, {"id":"J","rua":"Rua 3","gateway":"gw-rua3"},
+    {"id":"K","rua":"Rua 3","gateway":"gw-rua3"}, {"id":"L","rua":"Rua 3","gateway":"gw-rua3"}
+  ],
+  "periodos": [
+    {
+      "periodo": 1,
+      "elapsed": 900,
+      "descricao": "Excedente inicial com duplicados e um valor atrasado (h20)",
+      "producoes": {"A":10.0,"B":11.0,"C":10.0,"D":9.5,"E":10.0,"F":11.5,"G":10.5,"H":9.5,"I":9.0,"J":10.0,"K":9.5,"L":10.5},
+      "consumos":  {"h1":2.0,"h2":2.0,"h3":2.5,"h4":2.0,"h5":3.0,"h6":2.5,"h7":2.0,"h8":1.5,"h9":3.0,"h10":2.5,"h11":3.0,"h12":2.5,"h13":2.0,"h14":2.0,"h15":2.5,"h16":2.5,"h17":3.0,"h18":4.0,"h19":2.5,"h20":3.0},
+      "duplicados": ["A", "h1"],
+      "atrasados": ["h20"],
+      "relatos": []
+    },
+    {
+      "periodo": 2,
+      "elapsed": 900,
+      "descricao": "Rua 2 inteira baixa por nuvem passageira (sem anomalia)",
+      "producoes": {"A":10.0,"B":11.0,"C":10.0,"D":9.5,"E":3.0,"F":3.2,"G":3.1,"H":2.9,"I":9.0,"J":10.0,"K":9.5,"L":10.5},
+      "consumos":  {"h1":2.0,"h2":2.0,"h3":2.5,"h4":2.0,"h5":3.0,"h6":2.5,"h7":2.0,"h8":1.5,"h9":3.0,"h10":2.5,"h11":3.0,"h12":2.5,"h13":2.0,"h14":2.0,"h15":2.5,"h16":2.5,"h17":3.0,"h18":4.0,"h19":2.5,"h20":3.0},
+      "duplicados": ["E"],
+      "atrasados": [],
+      "relatos": []
+    },
+    {
+      "periodo": 3,
+      "elapsed": 900,
+      "descricao": "Consumo sobe muito e termina o excedente (excedente.terminado)",
+      "producoes": {"A":9.0,"B":9.5,"C":9.0,"D":8.5,"E":9.0,"F":10.0,"G":9.5,"H":9.0,"I":8.5,"J":9.0,"K":8.5,"L":9.5},
+      "consumos":  {"h1":6.0,"h2":6.0,"h3":6.5,"h4":6.0,"h5":7.0,"h6":6.5,"h7":6.0,"h8":5.5,"h9":7.0,"h10":6.5,"h11":7.0,"h12":6.5,"h13":6.0,"h14":6.0,"h15":6.5,"h16":6.5,"h17":7.0,"h18":8.0,"h19":6.5,"h20":7.0},
+      "duplicados": ["h18"],
+      "atrasados": ["L"],
+      "relatos": []
+    },
+    {
+      "periodo": 4,
+      "elapsed": 900,
+      "descricao": "Anomalia sombra no telhado B + relato de andaime",
+      "producoes": {"A":10.0,"B":4.5,"C":10.0,"D":9.5,"E":10.0,"F":11.5,"G":10.5,"H":9.5,"I":9.0,"J":10.0,"K":9.5,"L":10.5},
+      "consumos":  {"h1":2.0,"h2":2.0,"h3":2.5,"h4":2.0,"h5":3.0,"h6":2.5,"h7":2.0,"h8":1.5,"h9":3.0,"h10":2.5,"h11":3.0,"h12":2.5,"h13":2.0,"h14":2.0,"h15":2.5,"h16":2.5,"h17":3.0,"h18":4.0,"h19":2.5,"h20":3.0},
+      "duplicados": [],
+      "atrasados": [],
+      "relatos": [
+        {"origem": "h3", "panelId": "B", "message": "Montaram um andaime mesmo ao lado e está a fazer sombra no painel"}
+      ]
+    },
+    {
+      "periodo": 5,
+      "elapsed": 900,
+      "descricao": "Anomalia sujidade no telhado F + relato de folhas e pó",
+      "producoes": {"A":10.0,"B":10.5,"C":10.0,"D":9.5,"E":10.0,"F":5.0,"G":10.5,"H":9.5,"I":9.0,"J":10.0,"K":9.5,"L":10.5},
+      "consumos":  {"h1":2.0,"h2":2.0,"h3":2.5,"h4":2.0,"h5":3.0,"h6":2.5,"h7":2.0,"h8":1.5,"h9":3.0,"h10":2.5,"h11":3.0,"h12":2.5,"h13":2.0,"h14":2.0,"h15":2.5,"h16":2.5,"h17":3.0,"h18":4.0,"h19":2.5,"h20":3.0},
+      "duplicados": ["F"],
+      "atrasados": [],
+      "relatos": [
+        {"origem": "h11", "panelId": "F", "message": "O meu painel está sujo, coberto de folhas e pó"}
+      ]
+    },
+    {
+      "periodo": 6,
+      "elapsed": 900,
+      "descricao": "Anomalia avaria no telhado J sem relato",
+      "producoes": {"A":10.0,"B":10.5,"C":10.0,"D":9.5,"E":10.0,"F":11.0,"G":10.5,"H":9.5,"I":9.0,"J":0.2,"K":9.5,"L":10.5},
+      "consumos":  {"h1":2.0,"h2":2.0,"h3":2.5,"h4":2.0,"h5":3.0,"h6":2.5,"h7":2.0,"h8":1.5,"h9":3.0,"h10":2.5,"h11":3.0,"h12":2.5,"h13":2.0,"h14":2.0,"h15":2.5,"h16":2.5,"h17":3.0,"h18":4.0,"h19":2.5,"h20":3.0},
+      "duplicados": [],
+      "atrasados": ["h19"],
+      "relatos": []
+    }
+  ]
+}

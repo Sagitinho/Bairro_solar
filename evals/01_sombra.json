@@ -1,0 +1,9 @@
+{
+  "nome": "01_sombra_andaime",
+  "panelId": "B",
+  "production": 4.5,
+  "neighbourMean": 10.0,
+  "history": [10.8, 10.9, 10.5, 4.5],
+  "reports": ["Montaram um andaime mesmo ao lado e está a fazer sombra no painel"],
+  "expectedCause": "sombra"
+}

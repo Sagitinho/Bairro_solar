@@ -1,0 +1,9 @@
+{
+  "nome": "02_sujidade_folhas",
+  "panelId": "F",
+  "production": 5.0,
+  "neighbourMean": 10.2,
+  "history": [9.8, 8.1, 6.4, 5.0],
+  "reports": ["O meu painel está muito sujo, coberto de folhas secas e pó"],
+  "expectedCause": "sujidade"
+}

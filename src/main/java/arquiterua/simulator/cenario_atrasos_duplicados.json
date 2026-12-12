@@ -1,0 +1,23 @@
+{
+  "nome": "cenario_gateways_instaveis",
+  "casas": [
+    {"id":"h1","panelId":"A","gateway":"gw-rua1"}, {"id":"h2","panelId":"A","gateway":"gw-rua1"},
+    {"id":"h3","panelId":"B","gateway":"gw-rua1"}, {"id":"h4","panelId":"B","gateway":"gw-rua1"}
+  ],
+  "telhados": [
+    {"id":"A","rua":"Rua 1","gateway":"gw-rua1"}, {"id":"B","rua":"Rua 1","gateway":"gw-rua1"},
+    {"id":"C","rua":"Rua 1","gateway":"gw-rua1"}, {"id":"D","rua":"Rua 1","gateway":"gw-rua1"}
+  ],
+  "periodos": [
+    {
+      "periodo": 1,
+      "elapsed": 900,
+      "descricao": "Múltiplos duplicados no gateway e 2 medições atrasadas após periodo.encerrado",
+      "producoes": {"A": 10.0, "B": 10.0, "C": 10.0, "D": 10.0},
+      "consumos":  {"h1": 4.0, "h2": 4.0, "h3": 4.0, "h4": 4.0},
+      "duplicados": ["A", "B", "h1", "h2"],
+      "atrasados": ["D", "h4"],
+      "relatos": []
+    }
+  ]
+}

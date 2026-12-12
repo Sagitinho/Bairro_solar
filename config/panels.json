@@ -1,0 +1,16 @@
+[
+  { "id": "A", "rua": "Rua 1", "production": 10.0, "neighbours": ["B", "C", "D"] },
+  { "id": "B", "rua": "Rua 1", "production": 11.0, "neighbours": ["A", "C", "D"] },
+  { "id": "C", "rua": "Rua 1", "production": 10.0, "neighbours": ["A", "B", "D"] },
+  { "id": "D", "rua": "Rua 1", "production": 9.5,  "neighbours": ["A", "B", "C"] },
+
+  { "id": "E", "rua": "Rua 2", "production": 10.0, "neighbours": ["F", "G", "H"] },
+  { "id": "F", "rua": "Rua 2", "production": 11.5, "neighbours": ["E", "G", "H"] },
+  { "id": "G", "rua": "Rua 2", "production": 10.5, "neighbours": ["E", "F", "H"] },
+  { "id": "H", "rua": "Rua 2", "production": 9.5,  "neighbours": ["E", "F", "G"] },
+
+  { "id": "I", "rua": "Rua 3", "production": 9.0,  "neighbours": ["J", "K", "L"] },
+  { "id": "J", "rua": "Rua 3", "production": 10.0, "neighbours": ["I", "K", "L"] },
+  { "id": "K", "rua": "Rua 3", "production": 9.5,  "neighbours": ["I", "J", "L"] },
+  { "id": "L", "rua": "Rua 3", "production": 10.5, "neighbours": ["I", "J", "K"] }
+]

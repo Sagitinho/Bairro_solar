@@ -1,0 +1,102 @@
+[
+  {
+    "id": "h1",
+    "panelId": "A",
+    "consumption": 3.0
+  },
+  {
+    "id": "h2",
+    "panelId": "A",
+    "consumption": 2.5
+  },
+  {
+    "id": "h3",
+    "panelId": "B",
+    "consumption": 4.0
+  },
+  {
+    "id": "h4",
+    "panelId": "B",
+    "consumption": 3.5
+  },
+  {
+    "id": "h5",
+    "panelId": "C",
+    "consumption": 6.0
+  },
+  {
+    "id": "h6",
+    "panelId": "C",
+    "consumption": 5.5
+  },
+  {
+    "id": "h7",
+    "panelId": "D",
+    "consumption": 2.0
+  },
+  {
+    "id": "h8",
+    "panelId": "D",
+    "consumption": 1.5
+  },
+  {
+    "id": "h9",
+    "panelId": "E",
+    "consumption": 5.0
+  },
+  {
+    "id": "h10",
+    "panelId": "E",
+    "consumption": 4.0
+  },
+  {
+    "id": "h11",
+    "panelId": "F",
+    "consumption": 7.0
+  },
+  {
+    "id": "h12",
+    "panelId": "F",
+    "consumption": 6.5
+  },
+  {
+    "id": "h13",
+    "panelId": "G",
+    "consumption": 3.5
+  },
+  {
+    "id": "h14",
+    "panelId": "G",
+    "consumption": 3.0
+  },
+  {
+    "id": "h15",
+    "panelId": "H",
+    "consumption": 5.0
+  },
+  {
+    "id": "h16",
+    "panelId": "H",
+    "consumption": 5.5
+  },
+  {
+    "id": "h17",
+    "panelId": "I",
+    "consumption": 6.0
+  },
+  {
+    "id": "h18",
+    "panelId": "J",
+    "consumption": 11.0
+  },
+  {
+    "id": "h19",
+    "panelId": "K",
+    "consumption": 4.0
+  },
+  {
+    "id": "h20",
+    "panelId": "L",
+    "consumption": 7.0
+  }
+]
